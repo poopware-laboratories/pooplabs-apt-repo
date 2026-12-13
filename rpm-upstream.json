@@ -4,5 +4,11 @@
     "repo": "vgs499p/ripple-mac",
     "release_tag": "v0.4.0-beta.6",
     "asset_pattern": "^ripple-native-0\\.4\\.0-0\\.beta\\.6\\.x86_64\\.rpm$"
+  },
+  {
+    "package": "pshellmaterial",
+    "repo": "poopware-laboratories/pShellMaterial",
+    "release_tag": "v26.12.0",
+    "asset_pattern": "^pshellmaterial-[0-9.]+-[0-9]+\\.noarch\\.rpm$"
   }
 ]
